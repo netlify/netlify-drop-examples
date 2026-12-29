@@ -110,7 +110,7 @@ instead of a reply.
 ## Features
 
 ### AI Capabilities
-- 🤖 Powered by Claude 3.5 Sonnet 
+- 🤖 Powered by Claude Sonnet 5.6 
 - 📝 Rich markdown formatting with syntax highlighting
 - 🎯 Customizable system prompts for tailored AI behavior
 - 🔄 Real-time message updates and streaming responses
@@ -129,7 +129,7 @@ instead of a reply.
 - **State Management**: TanStack Store v0.8+
 - **Database**: Convex (optional)
 - **UI**: [App Packs UI](https://www.npmjs.com/package/app-packs-ui) components + Tailwind CSS 4
-- **AI Integration**: Anthropic's Claude API (Claude Sonnet 4.5)
+- **AI Integration**: Anthropic's Claude API (Claude Sonnet 5.6)
 - **Build Tool**: Vite 7
 
 ### Prerequisites

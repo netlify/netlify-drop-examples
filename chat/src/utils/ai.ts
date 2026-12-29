@@ -140,8 +140,9 @@ export const genAIResponse = createServerFn({ method: 'GET', response: 'raw' })
 
     try {
       const stream = await anthropic.messages.stream({
-        model: demo ? limits.model : 'claude-sonnet-4-5-20250929',
-        max_tokens: demo ? limits.maxOutputTokens : 4096,
+        model: demo ? limits.model : 'claude-sonnet-5-6',
+        // Sonnet 5.6 always thinks, and thinking counts toward max_tokens.
+        max_tokens: demo ? limits.maxOutputTokens : 16000,
         system: systemPrompt,
         messages,
       })
